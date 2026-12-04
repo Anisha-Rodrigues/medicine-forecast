@@ -1,0 +1,9 @@
+medicine_id,name,category,atc_code,lead_time_days,shelf_life_days,cold_chain
+1,Acetic acid NSAIDs (M01AB),anti-inflammatory,M01AB,3,730,0
+2,Propionic acid NSAIDs (M01AE),anti-inflammatory,M01AE,3,730,0
+3,Salicylic acid analgesics (N02BA),analgesic,N02BA,3,730,0
+4,Paracetamol-type analgesics (N02BE),analgesic,N02BE,3,730,0
+5,Anxiolytics (N05B),psycholeptic,N05B,5,730,0
+6,Hypnotics and sedatives (N05C),psycholeptic,N05C,5,730,0
+7,Obstructive airway disease drugs (R03),respiratory,R03,3,540,0
+8,Systemic antihistamines (R06),respiratory,R06,3,730,0

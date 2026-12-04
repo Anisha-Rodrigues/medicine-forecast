@@ -1,0 +1,42 @@
+{
+  "model_version": "v20261204-163153",
+  "trained_through": "2019-10-08",
+  "n_medicines": 8,
+  "demand_classes": {
+    "smooth": 6,
+    "intermittent": 1,
+    "erratic": 1
+  },
+  "champion_per_class": {
+    "erratic": "ma28",
+    "intermittent": "sba",
+    "smooth": "sba"
+  },
+  "test_wape_7d": {
+    "ma28": 0.376,
+    "snaive": 0.376,
+    "croston": 0.35,
+    "sba": 0.372,
+    "ridge": 0.322,
+    "rf": 0.355
+  },
+  "test_wape_daily": {
+    "ma28": 0.507,
+    "snaive": 0.522,
+    "croston": 0.485,
+    "sba": 0.497,
+    "ridge": 0.479,
+    "rf": 0.495
+  },
+  "models_trained": [
+    "ma28",
+    "snaive",
+    "croston",
+    "sba",
+    "ridge",
+    "rf"
+  ],
+  "data_source": "pharmacy:salesdaily.csv",
+  "validation_windows": 6,
+  "note": "Metrics are on one held-out 30-day window (see README for how noisy that is)."
+}

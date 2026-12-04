@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: medelex-pharmacy-app
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: AUTO_SEED_ON_STARTUP
+        value: "true"
+      - key: ENABLE_SCHEDULER
+        value: "true"

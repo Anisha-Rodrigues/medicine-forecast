@@ -1,0 +1,9 @@
+medicine_id,model_name,model_version,avg_daily_demand,reorder_point,safety_stock,stock_position,reorder_needed,suggested_order_qty,capped_by_shelf_life,days_of_cover
+1,sba,v20261204-163153,4.83,22.6,8.1,204,False,0,False,42.2
+2,sba,v20261204-163153,3.95,17.7,5.8,4,True,70,False,1.0
+3,sba,v20261204-163153,2.7,13.3,5.2,82,False,0,False,30.3
+4,sba,v20261204-163153,37.07,136.0,24.8,516,False,0,False,13.9
+5,sba,v20261204-163153,8.95,59.4,14.7,274,False,0,False,30.6
+6,sba,v20261204-163153,0.56,5.7,2.9,26,False,0,False,46.7
+7,ma28,v20261204-163153,4.73,29.8,15.7,7,True,90,False,1.5
+8,sba,v20261204-163153,2.33,13.8,6.8,38,False,0,False,16.3
